@@ -199,21 +199,7 @@ ping google.com
 
 If these tests succeed, the Raspberry Pi is working as a Wi-Fi router.
 
-## 7. Repository Structure
-
-```text
-raspberry-pi-router/
-├── config/
-│   ├── hostapd.conf
-│   ├── dnsmasq.conf
-│   └── router-iptables.sh
-├── docs/
-├── scripts/
-├── README.md
-└── .gitignore
-```
-
-## 8. Technologies Used
+## 7. Technologies Used
 
 - Raspberry Pi OS
 - Linux
@@ -224,16 +210,9 @@ raspberry-pi-router/
 - NAT
 - IPv4 forwarding
 
-## 9. Result
+## 8. Result
 
 The Raspberry Pi successfully creates a Wi-Fi access point and shares an existing Internet connection with connected devices.
-
-## 10. Security Notes
-
-- Use a strong Wi-Fi password.
-- Never publish real passwords or private keys.
-- Review firewall rules before using the configuration on another network.
-- The interface names and IP addresses may need to be adapted to the user's environment.
 
 ## Author
 
